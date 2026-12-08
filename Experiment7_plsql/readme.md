@@ -1,7 +1,7 @@
 # Experiment 7: PL/SQL – Variables, Control Structures and Loops
 
- NAME : UDHAYAMOORTHY A
- REG NO: 212225040477
+## NAME : UDHAYAMOORTHY A
+## REG NO: 212225040477
 
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
